@@ -13,7 +13,7 @@ function Layout({ children }) {
                     <img src='/valmologo.png' alt='valmologo' className='md:h-12 md:w-auto w-[190px]'></img>
 
                     <div className='w-full md:w-[25%] flex flex-col justify-center md:ml-8'>
-                        <h2 className='text-gray-200 text-[18px] mb-1'>Fashnear Technologies Private Limited</h2>
+                        <h2 className='text-gray-200 text-[18px] mb-1'>VALMO TRANSPORTATION PRIVATE LIMITED</h2>
                         <div className='flex gap-2'>
                             <MapPin className='w-32' />
                             <p className='text-[13px]'>
